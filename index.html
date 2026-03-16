@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advocacy Strategy</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; padding: 1.5rem; background: #fff; color: #222; }
+  .section-label { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 1.25rem; color: #888; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 1.5rem; }
+  .tab { padding: 8px 16px; border-radius: 8px; border: 1px solid #ccc; font-size: 14px; font-weight: 500; cursor: pointer; background: #fff; color: #555; transition: all 0.15s; }
+  .tab.active { color: #111; border-color: #888; background: #f2f2f2; }
+  .panel { display: none; border-radius: 12px; border: 1px solid #e0e0e0; overflow: hidden; }
+  .panel.visible { display: block; }
+  .panel-header { padding: 1rem 1.25rem; }
+  .panel-title { font-size: 18px; font-weight: 500; margin-bottom: 4px; }
+  .panel-subtitle { font-size: 13px; color: #666; }
+  .panel-body { border-top: 1px solid #e0e0e0; }
+  .item { display: flex; gap: 16px; padding: 14px 1.25rem; border-bottom: 1px solid #f0f0f0; align-items: flex-start; }
+  .item:last-child { border-bottom: none; }
+  .item-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; margin-top: 8px; }
+  .item-name { font-size: 14px; font-weight: 500; color: #111; margin-bottom: 4px; }
+  .item-desc { font-size: 13px; line-height: 1.6; color: #555; }
+  .stat { display: inline-block; font-weight: 500; padding: 1px 6px; border-radius: 4px; }
+
+  .policy .panel-header { background: #EBF3FB; }
+  .policy .panel-title { color: #185FA5; }
+  .policy .item-dot { background: #185FA5; }
+  .policy .stat { background: #EBF3FB; color: #185FA5; }
+  .policy.tab.active { background: #EBF3FB; border-color: #185FA5; color: #185FA5; }
+
+  .ngo .panel-header { background: #E8F5EF; }
+  .ngo .panel-title { color: #0F6E56; }
+  .ngo .item-dot { background: #0F6E56; }
+  .ngo .stat { background: #E8F5EF; color: #0F6E56; }
+  .ngo.tab.active { background: #E8F5EF; border-color: #0F6E56; color: #0F6E56; }
+
+  .community .panel-header { background: #FDF3E7; }
+  .community .panel-title { color: #854F0B; }
+  .community .item-dot { background: #854F0B; }
+  .community .stat { background: #FDF3E7; color: #854F0B; }
+  .community.tab.active { background: #FDF3E7; border-color: #854F0B; color: #854F0B; }
+</style>
+</head>
+<body>
+
+<div class="section-label">Advocacy strategy — who we are talking to and how</div>
+
+<div class="tabs">
+  <button class="tab policy active" onclick="show('policymakers', this)">Policymakers</button>
+  <button class="tab ngo" onclick="show('ngo', this)">Stakeholders & NGOs</button>
+  <button class="tab community" onclick="show('community', this)">Community & Public</button>
+</div>
+
+<div class="panel policy visible" id="policymakers">
+  <div class="panel-header">
+    <div class="panel-title">Advocating to policymakers</div>
+    <div class="panel-subtitle">Translating evidence into legislative and regulatory action</div>
+  </div>
+  <div class="panel-body">
+    <div class="item">
+      <div class="item-dot"></div>
+      <div>
+        <div class="item-name">Lead with the economic argument</div>
+        <div class="item-desc">The EPA's own cost-benefit analysis found Clean Air Act regulations returned <span class="stat">40 to 1</span> on investment between 1970 and 1990. Frame cumulative impact assessment requirements not as new regulatory burden but as closing a loophole within existing Clean Air Act authority — protecting the investment already made in air quality infrastructure.</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-dot"></div>
+      <div>
+        <div class="item-name">Present the racial disparity data as a legal liability</div>
+        <div class="item-desc">Tessum et al. (2019) found Black Americans are exposed to <span class="stat">56% more PM2.5</span> than they generate while White Americans experience 17% less. Under existing federal environmental justice executive orders, this disparity creates legal exposure for agencies that continue permitting industrial development in overburdened communities without cumulative review.</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-dot"></div>
+      <div>
+        <div class="item-name">Use the state's own tools against inaction</div>
+        <div class="item-desc">CalEnviroScreen and EJSCREEN already identify San Bernardino ZIP codes as among the most overburdened in California and the nation. Policymakers cannot claim ignorance — the evidence is produced by their own agencies. Testimony before the South Coast AQMD board and San Bernardino County Board of Supervisors should center this data prominently.</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-dot"></div>
+      <div>
+        <div class="item-name">Proposed venues for testimony</div>
+        <div class="item-desc">South Coast Air Quality Management District public hearings, San Bernardino County Board of Supervisors meetings, California Air Resources Board rulemaking sessions, and state legislative committees on environmental justice and public health. Each venue requires translating the same evidence into the specific regulatory authority that body holds.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="panel ngo" id="ngo">
+  <div class="panel-header">
+    <div class="panel-title">Building stakeholder & NGO partnerships</div>
+    <div class="panel-subtitle">Connecting legal, community, clinical, and regulatory threads into a unified front</div>
+  </div>
+  <div class="panel-body">
+    <div class="item">
+      <div class="item-dot"></div>
+      <div>
+        <div class="item-name">Earthjustice — legal strategy alignment</div>
+        <div class="item-desc">Earthjustice is already litigating in Bloomington and secured the court ruling that found San Bernardino County's CEQA review faulty. Advocacy recommendations should align with their existing legal strategy — the court victory creates a precedent that strengthens the case for mandatory independent environmental review in environmental justice communities statewide.</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-dot"></div>
+      <div>
+        <div class="item-name">CCAEJ — community organizing backbone</div>
+        <div class="item-desc">The Center for Community Action and Environmental Justice is the primary community-based organization already organizing Bloomington and Fontana residents. Any advocacy effort that does not center CCAEJ risks duplicating work and losing community trust. Partner early, follow their lead on community engagement, and provide research and policy support to amplify their existing organizing.</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-dot"></div>
+      <div>
+        <div class="item-name">Loma Linda University Health — clinical & research partner</div>
+        <div class="item-desc">Loma Linda has documented the transportation barriers and healthcare access gaps driving missed asthma appointments in San Bernardino. As a major regional health system they carry institutional credibility with policymakers. A formal research partnership would strengthen the evidentiary case and create a clinical infrastructure for implementing mobile health and specialist access recommendations.</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-dot"></div>
+      <div>
+        <div class="item-name">California Air Resources Board — regulatory partner</div>
+        <div class="item-desc">CARB holds authority over diesel truck and fleet emissions statewide and can act without federal approval. Advocating for accelerated truck electrification timelines and stricter idling restrictions in environmental justice communities is achievable through CARB rulemaking — a faster pathway than federal Clean Air Act amendment.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="panel community" id="community">
+  <div class="panel-header">
+    <div class="panel-title">Advocating to the community & public</div>
+    <div class="panel-subtitle">Translating data into lived experience and mobilizing residents as advocates</div>
+  </div>
+  <div class="panel-body">
+    <div class="item">
+      <div class="item-dot"></div>
+      <div>
+        <div class="item-name">Lead with concrete local facts, not statistics</div>
+        <div class="item-desc">Warehouses approved within <span class="stat">60 feet of homes</span> and directly across from elementary schools. At least <span class="stat">100 residences demolished</span> to make room for logistics facilities. A projected <span class="stat">1,300 new diesel truck trips per day</span> through Bloomington. The county that approved this development refused to translate the planning documents into Spanish for the predominantly Spanish-speaking community it affected.</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-dot"></div>
+      <div>
+        <div class="item-name">Community mobilization strategy</div>
+        <div class="item-desc">Partner with CCAEJ to conduct town halls in Bloomington, Fontana, and Rialto — the three communities bearing the highest combined pollution and asthma burden. Meetings should be held in Spanish and English, focus on connecting residents' daily health experiences to the policy decisions that created those conditions, and provide clear actionable steps for participation in upcoming regulatory hearings.</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-dot"></div>
+      <div>
+        <div class="item-name">Deploy real-time air quality data as a public advocacy tool</div>
+        <div class="item-desc">Install low-cost air quality sensors with publicly accessible dashboards in overburdened neighborhoods. When residents can see their own real-time PM2.5 exposure data — and compare it to wealthier neighboring communities — abstract policy arguments become immediate and personal. This data also strengthens the evidentiary record for regulatory proceedings.</div>
+      </div>
+    </div>
+    <div class="item">
+      <div class="item-dot"></div>
+      <div>
+        <div class="item-name">Spanish-language and culturally appropriate outreach</div>
+        <div class="item-desc">The county's refusal to translate planning documents was not an oversight — it was a pattern of exclusion. Counter it deliberately: all community outreach materials, town hall proceedings, and public health education must be provided in Spanish. Partner with Spanish-language media outlets in the Inland Empire to reach residents who may not engage with English-language institutional communications.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function show(id, tab) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('visible'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('visible');
+  tab.classList.add('active');
+}
+</script>
+
+</body>
+</html>
